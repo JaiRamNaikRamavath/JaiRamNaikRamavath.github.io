@@ -222,17 +222,18 @@
       gap: 18px;
       margin-bottom: 14px;
     }
- body::before {
+body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.4;
-  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 700'><g fill='none' stroke='%2338bdf8' stroke-width='2'><path d='M255 180V130L215 90H120M275 180V110L245 80V30M295 180V20M315 180V60L345 30M335 180V110L395 50H470M355 180V140L385 110H540M240 195H190L160 165H50M240 215H30M240 235H170L130 275H60M240 255H200L120 335M240 275H215L175 315V390L90 475M360 195H420L450 165H560M360 215H580M360 235H430L470 275H550M360 255H400L480 335M360 275H385L425 315V390L510 475M255 300V370L205 420V540L130 615M275 300V450L245 480V640M295 300V680M315 300V430L355 470V610M335 300V380L405 450V520L480 595'/><path stroke-width='7' d='M255 180v-9M275 180v-9M295 180v-9M315 180v-9M335 180v-9M355 180v-9M255 300v9M275 300v9M295 300v9M315 300v9M335 300v9M240 195h-9M240 215h-9M240 235h-9M240 255h-9M240 275h-9M360 195h9M360 215h9M360 235h9M360 255h9M360 275h9'/><rect x='240' y='180' width='120' height='120' rx='8' stroke-width='4'/><path stroke-width='10' stroke-dasharray='5 5' d='M150 380h50M405 370h50M180 600h40M390 640h50M100 130h40M460 220h40'/></g><g fill='%2338bdf8'><circle cx='120' cy='90' r='6'/><circle cx='245' cy='30' r='6'/><circle cx='295' cy='20' r='6'/><circle cx='345' cy='30' r='6'/><circle cx='470' cy='50' r='6'/><circle cx='540' cy='110' r='6'/><circle cx='50' cy='165' r='6'/><circle cx='30' cy='215' r='6'/><circle cx='60' cy='275' r='6'/><circle cx='120' cy='335' r='6'/><circle cx='90' cy='475' r='6'/><circle cx='560' cy='165' r='6'/><circle cx='580' cy='215' r='6'/><circle cx='550' cy='275' r='6'/><circle cx='480' cy='335' r='6'/><circle cx='510' cy='475' r='6'/><circle cx='130' cy='615' r='6'/><circle cx='245' cy='640' r='6'/><circle cx='295' cy='680' r='6'/><circle cx='355' cy='610' r='6'/><circle cx='480' cy='595' r='6'/></g><path fill='%23ff9933' d='M255 198h90v28h-90z'/><path fill='%23fff' d='M255 226h90v28h-90z'/><path fill='%23138808' d='M255 254h90v28h-90z'/><circle cx='300' cy='240' r='10' fill='none' stroke='%23000080' stroke-width='3'/></svg>") center / contain no-repeat;
+  opacity: 0.22;
+  transform: translateY(14vh);
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 700'><g fill='none' stroke='%2338bdf8' stroke-width='2'><path d='M255 180V130L215 90H120M275 180V110L245 80V30M295 180V20M315 180V60L345 30M335 180V110L395 50H470M355 180V140L385 110H540M240 195H190L160 165H50M240 215H30M240 235H170L130 275H60M240 255H200L120 335M240 275H215L175 315V390L90 475M360 195H420L450 165H560M360 215H580M360 235H430L470 275H550M360 255H400L480 335M360 275H385L425 315V390L510 475M255 300V370L205 420V540L130 615M275 300V450L245 480V640M295 300V680M315 300V430L355 470V610M335 300V380L405 450V520L480 595'/><rect x='210' y='150' width='180' height='180' rx='12' fill='%230b1120' stroke-width='4'/><rect x='232' y='172' width='136' height='136' rx='6'/><path stroke-width='7' d='M255 150v-10M275 150v-10M295 150v-10M315 150v-10M335 150v-10M355 150v-10M255 330v10M275 330v10M295 330v10M315 330v10M335 330v10M210 195h-10M210 215h-10M210 235h-10M210 255h-10M210 275h-10M390 195h10M390 215h10M390 235h10M390 255h10M390 275h10'/></g><g fill='%2338bdf8'><circle cx='250' cy='190' r='6'/><circle cx='120' cy='90' r='6'/><circle cx='245' cy='30' r='6'/><circle cx='295' cy='20' r='6'/><circle cx='345' cy='30' r='6'/><circle cx='470' cy='50' r='6'/><circle cx='540' cy='110' r='6'/><circle cx='50' cy='165' r='6'/><circle cx='30' cy='215' r='6'/><circle cx='60' cy='275' r='6'/><circle cx='120' cy='335' r='6'/><circle cx='90' cy='475' r='6'/><circle cx='560' cy='165' r='6'/><circle cx='580' cy='215' r='6'/><circle cx='550' cy='275' r='6'/><circle cx='480' cy='335' r='6'/><circle cx='510' cy='475' r='6'/><circle cx='130' cy='615' r='6'/><circle cx='245' cy='640' r='6'/><circle cx='295' cy='680' r='6'/><circle cx='355' cy='610' r='6'/><circle cx='480' cy='595' r='6'/></g></svg>") center / contain no-repeat;
 }
 
-.card { background: rgba(17, 24, 39, 0.7); }
+.card { background: rgba(17, 24, 39, 0.85); }
   </style>
 </head>
 <body>
