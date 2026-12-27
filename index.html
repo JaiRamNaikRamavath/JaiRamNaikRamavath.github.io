@@ -232,7 +232,12 @@ body::before {
   transform: translateY(14vh);
   background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 700'><g fill='none' stroke='%2338bdf8' stroke-width='2'><path d='M255 180V130L215 90H120M275 180V110L245 80V30M295 180V20M315 180V60L345 30M335 180V110L395 50H470M355 180V140L385 110H540M240 195H190L160 165H50M240 215H30M240 235H170L130 275H60M240 255H200L120 335M240 275H215L175 315V390L90 475M360 195H420L450 165H560M360 215H580M360 235H430L470 275H550M360 255H400L480 335M360 275H385L425 315V390L510 475M255 300V370L205 420V540L130 615M275 300V450L245 480V640M295 300V680M315 300V430L355 470V610M335 300V380L405 450V520L480 595'/><rect x='210' y='150' width='180' height='180' rx='12' fill='%230b1120' stroke-width='4'/><rect x='232' y='172' width='136' height='136' rx='6'/><path stroke-width='7' d='M255 150v-10M275 150v-10M295 150v-10M315 150v-10M335 150v-10M355 150v-10M255 330v10M275 330v10M295 330v10M315 330v10M335 330v10M210 195h-10M210 215h-10M210 235h-10M210 255h-10M210 275h-10M390 195h10M390 215h10M390 235h10M390 255h10M390 275h10'/></g><g fill='%2338bdf8'><circle cx='250' cy='190' r='6'/><circle cx='120' cy='90' r='6'/><circle cx='245' cy='30' r='6'/><circle cx='295' cy='20' r='6'/><circle cx='345' cy='30' r='6'/><circle cx='470' cy='50' r='6'/><circle cx='540' cy='110' r='6'/><circle cx='50' cy='165' r='6'/><circle cx='30' cy='215' r='6'/><circle cx='60' cy='275' r='6'/><circle cx='120' cy='335' r='6'/><circle cx='90' cy='475' r='6'/><circle cx='560' cy='165' r='6'/><circle cx='580' cy='215' r='6'/><circle cx='550' cy='275' r='6'/><circle cx='480' cy='335' r='6'/><circle cx='510' cy='475' r='6'/><circle cx='130' cy='615' r='6'/><circle cx='245' cy='640' r='6'/><circle cx='295' cy='680' r='6'/><circle cx='355' cy='610' r='6'/><circle cx='480' cy='595' r='6'/></g></svg>") center / contain no-repeat;
 }
-
+.lead { color: #e5e7eb; font-size: 0.95rem; margin-bottom: 14px; }
+details summary { cursor: pointer; color: var(--accent); font-weight: 600; margin-top: 14px; }
+.label { color: var(--accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin: 18px 0 8px; }
+.arch { display: flex; flex-wrap: wrap; gap: 10px; }
+.arch div { flex: 1; min-width: 160px; text-align: center; padding: 12px; background: #0f172a; border: 1px solid var(--border); border-top: 3px solid var(--accent); font-weight: 600; font-size: 0.9rem; }
+.arch small { display: block; color: var(--muted); font-weight: 400; }
 .card { background: rgba(17, 24, 39, 0.85); }
   </style>
 </head>
@@ -382,26 +387,50 @@ body::before {
     <!-- Projects -->
     <section id="projects">
       <h2>Key Engineering Projects</h2>
+      
+  <!-- Project 1 -->
+<div class="card project-card">
+  <div class="project-top">
+    <div class="project-title">1. Industrial IoT Gateway</div>
+    <span class="project-type">Professional R&D Project</span>
+  </div>
+  <p class="lead">ESP32-based gateway that reads field devices over Modbus and sends data to the cloud over Wi-Fi, Ethernet or 4G, with SD card backup during network failures.</p>
+  <div class="tags">
+    <span class="tag">ESP32</span><span class="tag">Modbus RTU</span><span class="tag">RS-485 / RS-232</span>
+    <span class="tag">W5500 Ethernet</span><span class="tag">4G LTE</span><span class="tag">MQTT / HTTPS</span><span class="tag">SD Card</span>
+  </div>
 
-      <!-- Project 1 -->
-      <div class="card project-card">
-        <div class="project-top">
-          <div class="project-title">1. Industrial IoT Gateway</div>
-          <span class="project-type">Professional R&D Project</span>
-        </div>
-        <p class="project-detail"><strong>Problem:</strong> Field devices across industrial sites required manual on-site visits for data collection and monitoring.</p>
-        <p class="project-detail"><strong>Solution:</strong> Built an ESP32-based IoT gateway aggregating field data over Modbus RTU/TCP and publishing to the cloud via Wi-Fi or 4G LTE (MQTT), featuring BLE and a web-based configuration UI.</p>
-        <div class="flow-box">Field Devices → Modbus RTU/TCP → ESP32 Gateway → Wi-Fi / 4G LTE → MQTT → Cloud</div>
-        <div class="tags">
-          <span class="tag">ESP32</span>
-          <span class="tag">C/C++</span>
-          <span class="tag">SIMCom & Quectel 4G</span>
-          <span class="tag">Modbus RTU/TCP</span>
-          <span class="tag">MQTT</span>
-          <span class="tag">BLE & Web UI</span>
-        </div>
-        <img src="project1.jpg" alt="Industrial IoT Gateway" class="project-img" onerror="this.style.display='none'" />
-      </div>
+  <details>
+    <summary>View project details</summary>
+
+    <div class="label">System Architecture</div>
+    <div class="arch">
+      <div>Field Devices<small>RS-485 / RS-232</small></div>
+      <div>ESP32 Gateway<small>Modbus Master + SD Card</small></div>
+      <div>Network<small>Wi-Fi / Ethernet / 4G</small></div>
+      <div>Cloud<small>MQTT(S) / HTTP(S)</small></div>
+    </div>
+
+    <div class="label">Hardware</div>
+    <ul class="clean-list">
+      <li>ESP32 with built-in 2.4 GHz Wi-Fi.</li>
+      <li>W5500 Ethernet controller over SPI.</li>
+      <li>SIMCom SIM7626S 4G module.</li>
+      <li>RS-485 and RS-232 interfaces, SD card and status LEDs.</li>
+    </ul>
+
+    <div class="label">My Contribution</div>
+    <ul class="clean-list">
+      <li>Developed the firmware from scratch to the finished product.</li>
+      <li>Implemented Modbus master to read device registers and publish them to the cloud.</li>
+      <li>Supported Wi-Fi, Ethernet and 4G, with one active network at a time.</li>
+      <li>Built store-and-forward: data is saved to the SD card during network loss and published to a dedicated topic on reconnection.</li>
+      <li>Added remote configuration and mode switching through commands over 4G, Wi-Fi or Ethernet.</li>
+      <li>Added a cloud connection status command and LED indication for network status.</li>
+    </ul>
+  </details>
+  <img src="project1.jpg" alt="Industrial IoT Gateway" class="project-img" onerror="this.style.display='none'" />
+</div>
 
       <!-- Project 2 -->
       <div class="card project-card">
