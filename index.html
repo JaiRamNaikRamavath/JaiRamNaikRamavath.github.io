@@ -239,6 +239,8 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 600; margi
 .arch div { flex: 1; min-width: 160px; text-align: center; padding: 12px; background: #0f172a; border: 1px solid var(--border); border-top: 3px solid var(--accent); font-weight: 600; font-size: 0.9rem; }
 .arch small { display: block; color: var(--muted); font-weight: 400; }
 .card { background: rgba(17, 24, 39, 0.85); }
+    .btn-group { gap: 8px; }
+.btn-group .btn { padding: 6px 12px; font-size: 0.8rem; border-radius: 6px; }
   </style>
 </head>
 <body>
@@ -266,17 +268,19 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 600; margi
 <div class="hero-text">
   <h1>Ramavath Pedda Jairam Naik</h1>
   <div class="subtitle">Embedded Software & Hardware Engineer | Firmware & Industrial IoT</div>
-  <p class="summary">
-    I design and develop embedded firmware for Industrial IoT products, from board bring-up to cloud connectivity.
-    My work includes gateways, remote I/O modules and LoRa sensor networks on ESP32, nRF52, STM32 and LPC platforms,
-    using Modbus, MQTT, CAN, BLE and 4G LTE. I enjoy solving hardware-software problems and building reliable systems
-    for real industrial environments.
-  </p>
-  <div class="btn-group">
-<a href="mailto:rpjairamnaik7@gmail.com" class="btn btn-primary">Email Me</a>
-<a href="https://www.linkedin.com/in/jairam-naik-ramavath0007" target="_blank" class="btn">LinkedIn</a>
-    <a href="#projects" class="btn">View Projects</a>
-  </div>
+<p class="summary">
+  Embedded Software Engineer with 1+ year of industry experience building Industrial IoT products. I develop C/C++
+  firmware for IoT gateways, remote I/O modules and LoRa sensor networks on ESP32, STM32, nRF52 and LPC2129/2148
+  (ARM7), from board bring-up to cloud connectivity. Skilled in FreeRTOS, Embedded Linux and Python, with protocols
+  including UART, SPI, I2C, CAN, BLE, LoRa, Wi-Fi, Wi-Fi HaLow, Ethernet, 4G LTE, Modbus RTU/TCP, MQTT/MQTTS
+  and HTTP/HTTPS.
+</p>
+<div class="btn-group">
+  <a href="mailto:rpjairamnaik7@gmail.com" class="btn btn-primary">✉ Mail</a>
+  <a href="https://www.linkedin.com/in/jairam-naik-ramavath0007" target="_blank" class="btn">LinkedIn</a>
+  <a href="#projects" class="btn">View Projects</a>
+  <a href="#contact" class="btn">Contact</a>
+</div>
 </div>
         <!-- Profile Photo: Save your suit image as profile.png in the same repo -->
         <img src="profile.png" alt="Ramavath Pedda Jairam Naik" class="hero-photo" onerror="this.onerror=null; this.src='profile.jpg';" />
@@ -359,13 +363,17 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 600; margi
           </div>
           <div class="exp-date">Sep 2025 – Present</div>
         </div>
-        <ul class="clean-list">
-          <li>Developed and maintained embedded firmware in C/C++ for Industrial IoT gateways and products across 8-bit and 32-bit microcontroller platforms.</li>
-          <li>Implemented UART, RS232, RS485, I2C, SPI, BLE, MQTT, and Modbus RTU/TCP communication.</li>
-          <li>Built gateway firmware on ESP32 with SIMCom and Quectel LTE modules supporting MQTT, Modbus, Wi-Fi, and BLE.</li>
-          <li>Integrated 7+ sensor types, communication modules, and peripherals with firmware.</li>
-          <li>Performed board bring-up, schematic analysis, functional validation, temperature testing, and debugging using oscilloscope, J-Link, and serial terminal.</li>
-        </ul>
+<ul class="clean-list">
+  <li>Developed and maintained C/C++ firmware for Industrial IoT gateways and products on 8-bit and 32-bit microcontrollers.</li>
+  <li>Built ESP32 gateway firmware from scratch to product, supporting Wi-Fi, W5500 Ethernet (SPI) and SIMCom / Quectel 4G LTE.</li>
+  <li>Implemented Modbus RTU/TCP, UART, RS232, RS485, I2C, SPI and BLE communication.</li>
+  <li>Integrated cloud connectivity over MQTT, MQTTS, HTTP and HTTPS.</li>
+  <li>Developed SD card store-and-forward to retain data during network failures and publish it after reconnection.</li>
+  <li>Added command-based remote configuration, mode switching, connection status checks and LED status indication.</li>
+<li>Developed firmware for remote I/O modules (DI, DO, AI, AO) with <strong>10-bit and 12-bit analog resolution</strong> and calibration routines over Modbus RTU (RS-485).</li>
+  <li>Integrated 7+ sensor types, including Sensirion, AHT and Bosch BME680 sensors.</li>
+  <li>Performed board bring-up, schematic analysis, functional validation, temperature testing and debugging using oscilloscope, J-Link and serial terminal.</li>
+</ul>
       </div>
 
       <div class="card exp-item">
